@@ -1,0 +1,21 @@
+table,th,td { background-color: lightblue; border: 2px dotted blue;}
+h1 { font-family: 'Times New Roman', Times, serif; color: blue; background-color: yellow;
+    font-weight: bold; text-align: center; }
+p { font-family: Verdana, Geneva, Tahoma,
+    sans-serif; text-align: justify 12px; color: navy;}
+body { background-color: powderblue;}
+h2 { background-color: black; color: white; 
+    font-family: Arial, Helvetica, sans-serif 15px;}
+h3 { color: blue; background-color: orange;
+     font-family: Arial, Helvetica, sans-serif 15px;}
+a { text-decoration: none;}
+a:link { color: purple ; width: 2em;}
+a:visited { color: grey;}
+a:hover { color: red; width: 20pt;
+     font-family: Arial, Helvetica, sans-serif 20pt;
+    background-color: yellow;}
+a:active { color: green; font-weight: bold;}
+.importante { background-color: red; color: yellow;}
+.titulo-grande { font-weight: bold; font-style: italic; 
+color: green; text-align: center;}
+#retrato { width: 200px; height: 300px; border: 2px solid blue;}
